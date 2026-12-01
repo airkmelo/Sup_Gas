@@ -1,30 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sup Gas</title>
+    <meta name="description" content="Conheça os serviços da Sup Gas: conveniência, drive-thru, lavação, mecânica e pet shop.">
+    <title>Sup Gas | Sua parada completa</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="home-page">
     <main class="main_box">
         <header>
-            <h1 id="postoh1"> <a href="index.html"> Sup Gas</a></h1>
-            <nav>
-            <ul class="lista_de_acesso">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="conveniencia.html">Conveniencia</a></li>
-                <li><a href="lavacao.html">Lavação</a></li>
-                <li><a href="mecanica.html">Mecanica</a></li>
-                <li><a href="petshop.html">Petshop</a></li>
-                <li><a href="controle_interno.html">Controle</a></li>
-                <li><a href="clientes.html">Clientes</a></li>
-            </ul>
+            <h1 id="postoh1"><a href="index.html">Sup Gas</a></h1>
+            <nav aria-label="Navegação principal">
+                <ul class="lista_de_acesso">
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="conveniencia.html">Conveniência</a></li>
+                    <li><a href="lavacao.html">Lavação</a></li>
+                    <li><a href="mecanica.html">Mecânica</a></li>
+                    <li><a href="petshop.html">Pet Shop</a></li>
+                    <li><a href="controle_interno.html">Controle</a></li>
+                    <li><a href="Clientes.html">Clientes</a></li>
+                </ul>
             </nav>
         </header>
-        
 
-    
+        <div class="inicio">
+            <section class="destaque" aria-labelledby="titulo-principal">
+                <div>
+                    <span class="selo">SUP GAS · SUA PARADA COMPLETA</span>
+                    <h2 id="titulo-principal">Mais cuidado para você, seu carro e seu <span>pet.</span></h2>
+                    <p>
+                        Resolva mais em uma só parada: aproveite a conveniência,
+                        cuide do seu veículo e encontre serviços para o seu melhor amigo.
+                    </p>
+                    <div class="botoes-destaque">
+                        <a class="botao" href="#servicos">Conheça nossos serviços</a>
+                        <a class="botao botao-secundario" href="conveniencia.html">Ver conveniência</a>
+                    </div>
+                </div>
+                <div class="ilustracao" aria-label="Ilustração de carro, compras e pet">
+                    <div>
+                        <span aria-hidden="true">🚗 🐾</span>
+                        <p>Uma parada. Várias soluções.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="servicos" id="servicos" aria-labelledby="titulo-servicos">
+                <div class="cabecalho-secao">
+                    <h2 id="titulo-servicos">O que você encontra por aqui</h2>
+                    <p>Praticidade para acompanhar a sua rotina, com opções para toda a família.</p>
+                </div>
+                <div class="grade-servicos">
+                    <article class="servico">
+                        <span class="icone" aria-hidden="true">🛍️</span>
+                        <div>
+                            <h3>Conveniência e drive-thru</h3>
+                            <p>Produtos para sua parada e opção de atendimento pelo drive-thru, incluindo sorvetes.</p>
+                            <a class="link-servico" href="conveniencia.html">Conheça a conveniência →</a>
+                        </div>
+                    </article>
+                    <article class="servico">
+                        <span class="icone" aria-hidden="true">🚘</span>
+                        <div>
+                            <h3>Lavação</h3>
+                            <p>Cuide do seu carro com o serviço de lavação da Sup Gas.</p>
+                            <a class="link-servico" href="lavacao.html">Saiba mais →</a>
+                        </div>
+                    </article>
+                    <article class="servico">
+                        <span class="icone" aria-hidden="true">🔧</span>
+                        <div>
+                            <h3>Mecânica</h3>
+                            <p>Atendimento mecânico para ajudar você a manter seu veículo em dia.</p>
+                            <a class="link-servico" href="mecanica.html">Saiba mais →</a>
+                        </div>
+                    </article>
+                    <article class="servico">
+                        <span class="icone" aria-hidden="true">🐶</span>
+                        <div>
+                            <h3>Pet Shop</h3>
+                            <p>Serviços para seu companheiro, como banho, tosa e outros cuidados.</p>
+                            <a class="link-servico" href="petshop.html">Conheça o Pet Shop →</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="chamada-final" aria-labelledby="titulo-chamada">
+                <h2 id="titulo-chamada">Passe na Sup Gas</h2>
+                <p>Estamos prontos para fazer parte do seu caminho.</p>
+            </section>
+        </div>
+
+        <footer>
+            <p>Sup Gas · Conveniência, cuidado e praticidade em uma só parada.</p>
+        </footer>
     </main>
 </body>
 </html>

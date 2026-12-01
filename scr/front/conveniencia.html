@@ -1,30 +1,157 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sup Gas</title>
+    <title>Sup Gas - Conveniência</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/clientes.css">
+    <link rel="stylesheet" href="css/conveniencia.css">
 </head>
 <body>
     <main class="main_box">
         <header>
-            <h1 id="postoh1"> <a href="index.html"> Sup Gas</a></h1>
+            <h1 id="postoh1"><a href="index.html">Sup Gas</a></h1>
             <nav>
-            <ul class="lista_de_acesso">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="conveniencia.html">Conveniencia</a></li>
-                <li><a href="lavacao.html">Lavação</a></li>
-                <li><a href="mecanica.html">Mecanica</a></li>
-                <li><a href="petshop.html">Petshop</a></li>
-                <li><a href="controle_interno.html">Controle</a></li>
-                <li><a href="clientes.html">Clientes</a></li>
-            </ul>
+                <ul class="lista_de_acesso">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="conveniencia.html">Conveniência</a></li>
+                    <li><a href="lavacao.html">Lavação</a></li>
+                    <li><a href="mecanica.html">Mecânica</a></li>
+                    <li><a href="petshop.html">Pet Shop</a></li>
+                    <li><a href="controle_interno.html">Controle</a></li>
+                    <li><a href="Clientes.html">Clientes</a></li>
+                </ul>
             </nav>
         </header>
-        
 
-    
+        <section class="cartao">
+            <h2>Cadastro de produto</h2>
+            <form id="form-produto">
+                <label for="id-produto">ID do produto
+                    <input id="id-produto" type="number" min="1" step="1" required>
+                </label>
+                <label for="nome-produto">Nome
+                    <input id="nome-produto" type="text" maxlength="100" required>
+                </label>
+                <label for="preco-produto">Preço
+                    <input id="preco-produto" type="number" min="0" step="0.01" required>
+                </label>
+                <label for="estoque-produto">Quantidade inicial em estoque
+                    <input id="estoque-produto" type="number" min="0" step="1" required>
+                </label>
+                <small>Depois do cadastro, o estoque é atualizado por vendas e abastecimentos.</small>
+                <div class="botoes">
+                    <button type="submit" id="btn-salvar-produto">Cadastrar produto</button>
+                    <button type="button" id="btn-cancelar-produto" hidden>Cancelar edição</button>
+                </div>
+                <p id="mensagem-produto" class="msg" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="cartao">
+            <h2>Produtos e estoque</h2>
+            <div class="tabela-rolavel">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th><th>Produto</th><th>Preço</th><th>Estoque</th><th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabela-produtos"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="cartao">
+            <h2>Registrar venda</h2>
+            <form id="form-venda">
+                <label for="id-venda">ID da venda
+                    <input id="id-venda" type="number" min="1" step="1" required>
+                </label>
+                <label for="produto-venda">Produto
+                    <select id="produto-venda" required>
+                        <option value="">Selecione um produto</option>
+                    </select>
+                </label>
+                <label for="quantidade-venda">Quantidade
+                    <input id="quantidade-venda" type="number" min="1" step="1" value="1" required>
+                </label>
+                <label for="preco-venda">Preço unitário cobrado
+                    <input id="preco-venda" type="number" min="0" step="0.01" required>
+                </label>
+                <p id="total-venda" class="resumo-venda">Total: R$ 0,00</p>
+                <label for="cliente-venda">ID do cliente (opcional)
+                    <input id="cliente-venda" type="text" maxlength="30">
+                </label>
+                <label for="carro-venda">ID do carro (opcional)
+                    <input id="carro-venda" type="text" maxlength="30">
+                </label>
+                <label for="data-venda">Data e hora
+                    <input id="data-venda" type="datetime-local" required>
+                </label>
+                <label for="local-venda">Local da venda
+                    <select id="local-venda" required>
+                        <option value="">Selecione o local</option>
+                        <option value="loja">Loja de Conveniência</option>
+                        <option value="drive-thru">Drive-thru</option>
+                    </select>
+                </label>
+                <button type="submit" id="btn-salvar-venda">Registrar venda</button>
+                <p id="mensagem-venda" class="msg" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="cartao">
+            <h2>Vendas registradas</h2>
+            <div class="tabela-rolavel">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th><th>Produto</th><th>Qtd.</th><th>Preço unitário</th>
+                            <th>Total</th><th>Cliente</th><th>Carro</th><th>Data e hora</th>
+                            <th>Local</th><th>Ação</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabela-vendas"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="cartao">
+            <h2>Registrar abastecimento</h2>
+            <form id="form-abastecimento">
+                <label for="id-entrega">ID da entrega
+                    <input id="id-entrega" type="number" min="1" step="1" required>
+                </label>
+                <label for="produto-abastecimento">Produto
+                    <select id="produto-abastecimento" required>
+                        <option value="">Selecione um produto</option>
+                    </select>
+                </label>
+                <label for="quantidade-abastecimento">Quantidade recebida
+                    <input id="quantidade-abastecimento" type="number" min="1" step="1" required>
+                </label>
+                <label for="data-abastecimento">Data da entrega
+                    <input id="data-abastecimento" type="date" required>
+                </label>
+                <button type="submit" id="btn-salvar-abastecimento">Registrar abastecimento</button>
+                <p id="mensagem-abastecimento" class="msg" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="cartao">
+            <h2>Abastecimentos registrados</h2>
+            <div class="tabela-rolavel">
+                <table>
+                    <thead>
+                        <tr><th>ID da entrega</th><th>Produto</th><th>Quantidade</th><th>Data</th><th>Ação</th></tr>
+                    </thead>
+                    <tbody id="tabela-abastecimentos"></tbody>
+                </table>
+            </div>
+        </section>
     </main>
+    <script src="js/conveniencia.js"></script>
 </body>
 </html>

@@ -1,0 +1,32 @@
+.cartao small {
+    display: block;
+    margin-top: -6px;
+    color: #c8c8c8;
+}
+
+.cartao table {
+    min-width: 620px;
+}
+
+@media (max-width: 700px) {
+    header {
+        height: auto;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .lista_de_acesso {
+        padding-left: 0;
+        margin: 0;
+    }
+
+    .lista_de_acesso li {
+        padding: 6px;
+    }
+
+    .cartao {
+        width: calc(100% - 24px);
+        margin: 12px auto;
+        padding: 16px;
+    }
+}

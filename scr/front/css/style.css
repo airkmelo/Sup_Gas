@@ -77,3 +77,280 @@ CONVENIENCIA
 CONTROLE INTERNO
 */
 
+.home-page {
+    --home-blue: #3f75c5;
+    --home-blue-light: #82b4ff;
+    --home-card: #1c1d20;
+    --home-text: #f5f5f5;
+    --home-muted: #c5cbd4;
+    background: #102b53;
+    color: var(--home-text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+.home-page header {
+    z-index: 2;
+    min-height: 76px;
+    height: auto;
+    background: #343a43;
+}
+
+.home-page #postoh1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+.home-page .lista_de_acesso {
+    margin: 0;
+    padding: 0;
+}
+
+.home-page .lista_de_acesso li {
+    position: static;
+    padding: 8px;
+}
+
+.home-page .lista_de_acesso a {
+    font-size: 0.95rem;
+}
+
+.home-page a {
+    text-align: left;
+}
+
+.home-page .inicio {
+    width: min(1120px, calc(100% - 40px));
+    margin: 0 auto;
+}
+
+.home-page .destaque {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 36px;
+    min-height: 410px;
+    padding: 52px 0;
+}
+
+.home-page .selo {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 5px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    color: #dceaff;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+}
+
+.home-page .destaque h2 {
+    max-width: 700px;
+    margin: 0;
+    font-size: clamp(2.4rem, 5vw, 4.5rem);
+    line-height: 1.08;
+}
+
+.home-page .destaque h2 span {
+    color: var(--home-blue-light);
+}
+
+.home-page .destaque p {
+    max-width: 620px;
+    margin: 20px 0 26px;
+    color: var(--home-muted);
+    font-size: 1.1rem;
+}
+
+.home-page .botoes-destaque {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.home-page .botao {
+    display: inline-block;
+    padding: 11px 18px;
+    border: 1px solid var(--home-blue-light);
+    border-radius: 5px;
+    background: var(--home-blue);
+    color: #fff;
+    font-weight: bold;
+    text-align: center;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.home-page .botao:hover {
+    background: #2f65b5;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.home-page .botao-secundario {
+    background: transparent;
+}
+
+.home-page .ilustracao {
+    display: grid;
+    min-height: 290px;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 22px;
+    background:
+        radial-gradient(circle at 50% 40%, rgba(130, 180, 255, 0.35), transparent 55%),
+        linear-gradient(145deg, #193c70, #17243b);
+    text-align: center;
+}
+
+.home-page .ilustracao span {
+    display: block;
+    font-size: 6rem;
+    line-height: 1.2;
+}
+
+.home-page .ilustracao p {
+    margin: 0;
+    color: #e4efff;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.home-page .servicos {
+    padding: 42px 0 68px;
+}
+
+.home-page .cabecalho-secao {
+    max-width: 650px;
+    margin-bottom: 24px;
+}
+
+.home-page .cabecalho-secao h2 {
+    margin: 0 0 8px;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+.home-page .cabecalho-secao p {
+    margin: 0;
+    color: var(--home-muted);
+}
+
+.home-page .grade-servicos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.home-page .servico {
+    display: flex;
+    gap: 16px;
+    min-height: 180px;
+    padding: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    background: var(--home-card);
+    box-sizing: border-box;
+}
+
+.home-page .icone {
+    flex: 0 0 54px;
+    display: grid;
+    width: 54px;
+    height: 54px;
+    place-items: center;
+    border-radius: 12px;
+    background: rgba(63, 117, 197, 0.25);
+    font-size: 1.8rem;
+}
+
+.home-page .servico h3 {
+    margin: 0 0 7px;
+    font-size: 1.25rem;
+}
+
+.home-page .servico p {
+    margin: 0 0 14px;
+    color: var(--home-muted);
+}
+
+.home-page .link-servico {
+    color: var(--home-blue-light);
+    font-weight: bold;
+}
+
+.home-page .link-servico:hover {
+    color: #fff;
+}
+
+.home-page .chamada-final {
+    margin: 0 0 54px;
+    padding: 30px;
+    border-radius: 10px;
+    background: linear-gradient(110deg, #265ba5, #193c70);
+    text-align: center;
+}
+
+.home-page .chamada-final h2 {
+    margin: 0 0 6px;
+}
+
+.home-page .chamada-final p {
+    margin: 0;
+    color: #e0ebfa;
+}
+
+.home-page footer {
+    padding: 20px;
+    background: #101923;
+    color: var(--home-muted);
+    text-align: center;
+}
+
+.home-page footer p {
+    margin: 0;
+}
+
+@media (max-width: 760px) {
+    .home-page header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 10px 16px;
+    }
+
+    .home-page .lista_de_acesso {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .home-page .lista_de_acesso li {
+        padding: 6px 8px;
+    }
+
+    .home-page .destaque {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 42px 0;
+    }
+
+    .home-page .ilustracao {
+        min-height: 210px;
+    }
+}
+
+@media (max-width: 560px) {
+    .home-page .inicio {
+        width: min(100% - 28px, 1120px);
+    }
+
+    .home-page .grade-servicos {
+        grid-template-columns: 1fr;
+    }
+
+    .home-page .servico {
+        padding: 19px;
+    }
+
+    .home-page .chamada-final {
+        padding: 24px 18px;
+    }
+}
+
